@@ -384,6 +384,7 @@ export const SITE = {
 };
 
 export const buildWaLink = (text) => {
+  const phone = SITE.whatsapp.replace(/[^0-9]/g, "");
   const msg = encodeURIComponent(text || "");
-  return `https://wa.me/${SITE.whatsapp.replace(/[^0-9]/g, "")}?text=${msg}`;
+  return `https://api.whatsapp.com/send?phone=${phone}&text=${msg}`;
 };
