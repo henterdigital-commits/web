@@ -1,0 +1,112 @@
+{
+  "theme": "light",
+  "archetype": "1 (Organic & Earthy) - Tropical Premium Variant",
+  "design_context": "Marketing Site / Landing Page (Tourism)",
+  "vibe": "Adventure, trust, fun, emotional. Friendly and vacation-like, not corporate. Premium yet accessible.",
+  "colors": {
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#F0F9FF",
+      "tertiary": "#ECFEFF"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "inverse": "#FFFFFF"
+    },
+    "accent": {
+      "ocean_blue": "#0284C7",
+      "turquoise": "#06B6D4",
+      "warm_yellow": "#FBBF24",
+      "sunset_orange": "#F97316",
+      "whatsapp_green": "#25D366"
+    }
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Outfit, sans-serif",
+      "weights": ["400", "600", "800"],
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["400", "500", "600"]
+    },
+    "scale": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold",
+      "h2": "text-3xl sm:text-4xl font-bold",
+      "h3": "text-xl sm:text-2xl font-semibold",
+      "body": "text-base lg:text-lg text-slate-600",
+      "small": "text-sm text-slate-500 uppercase tracking-widest"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Generous spacing: py-20 or py-24 for main sections, gap-8 to gap-12 for grids.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "borders": "rounded-3xl (soft, friendly shapes). Never use sharp edges for main containers.",
+    "shadows": "Soft, diffuse shadows: shadow-[0_8px_30px_rgb(2,132,199,0.06)]"
+  },
+  "components": {
+    "header": {
+      "style": "Glassmorphism. fixed w-full z-50 backdrop-blur-xl bg-white/80 border-b border-white/20 transition-all duration-300",
+      "elements": "Logo, navigation links (hidden on mobile, hamburger instead), ES/EN toggle, CTA 'Reservar'"
+    },
+    "hero": {
+      "style": "Full height (min-h-[80vh] or 90vh) background image with gradient overlay. Content left-aligned or centered, highly emotional.",
+      "overlay": "bg-gradient-to-r from-black/60 via-black/30 to-transparent",
+      "cta": "Large button, Ocean Blue to Turquoise gradient, or Sunset Orange for high contrast."
+    },
+    "tours_cards": {
+      "style": "Bento-style or 3-column grid. White background, rounded-3xl, overflow-hidden. Image at top (h-48 or h-64), content below.",
+      "interactions": "hover:-translate-y-2 hover:shadow-xl transition-all duration-300"
+    },
+    "instagram_gallery": {
+      "style": "Bento grid layout. Mix of square, tall, and wide images. rounded-2xl."
+    },
+    "faq": {
+      "style": "Use Shadcn UI Accordion, customized with rounded corners and no outer borders. Text-left alignment."
+    },
+    "floating_whatsapp": {
+      "style": "fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-lg flex items-center justify-center",
+      "animation": "Use framer-motion for a continuous soft pulse effect (scale 1 to 1.05 and glowing box-shadow)."
+    }
+  },
+  "animations": {
+    "scroll_reveal": "Use framer-motion 'whileInView' for sections (fade in and slide up slightly from y: 40, duration: 0.6s).",
+    "staggered_lists": "Stagger children in grids (Tours, Gallery) by 0.1s or 0.2s."
+  },
+  "media": {
+    "hero_bg": {
+      "url": "https://images.pexels.com/photos/17908152/pexels-photo-17908152.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Dramatic rock formation over the vibrant sea in Cabo San Lucas, Mexico."
+    },
+    "tours": {
+      "tour_arco": "https://images.unsplash.com/photo-1674976007523-76f516cdb65e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwxfHxlbCUyMGFyY28lMjBjYWJvJTIwc2FuJTIwbHVjYXN8ZW58MHx8fHwxNzc5MjI1ODc2fDA&ixlib=rb-4.1.0&q=85",
+      "tour_atardecer": "https://images.unsplash.com/photo-1604064412467-af16406b5ba5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwyfHxib2F0JTIwdG91ciUyMHN1bnNldCUyMG9jZWFufGVufDB8fHx8MTc3OTIyNTg3Nnww&ixlib=rb-4.1.0&q=85",
+      "tour_fauna": "https://images.unsplash.com/photo-1608093425068-0715d1e64e1a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzB8MHwxfHNlYXJjaHwxfHxzZWElMjBsaW9uJTIwY2FibyUyMHNhbiUyMGx1Y2FzfGVufDB8fHx8MTc3OTIyNTg3Nnww&ixlib=rb-4.1.0&q=85"
+    },
+    "gallery": [
+      "https://images.unsplash.com/photo-1583196694969-9d12361fc647?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwzfHxlbCUyMGFyY28lMjBjYWJvJTIwc2FuJTIwbHVjYXN8ZW58MHx8fHwxNzc5MjI1ODc2fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1778109375899-078e1f741422?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwzfHxib2F0JTIwdG91ciUyMHN1bnNldCUyMG9jZWFufGVufDB8fHx8MTc3OTIyNTg3Nnww&ixlib=rb-4.1.0&q=85",
+      "https://images.pexels.com/photos/31689200/pexels-photo-31689200.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.unsplash.com/photo-1764683421792-f17123d1886d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwxfHxib2F0JTIwdG91ciUyMHN1bnNldCUyMG9jZWFufGVufDB8fHx8MTc3OTIyNTg3Nnww&ixlib=rb-4.1.0&q=85"
+    ],
+    "about": {
+      "url": "https://images.unsplash.com/photo-1583207884889-658f0bcef315?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwyfHxlbCUyMGFyY28lMjBjYWJvJTIwc2FuJTIwbHVjYXN8ZW58MHx8fHwxNzc5MjI1ODc2fDA&ixlib=rb-4.1.0&q=85",
+      "description": "El Arco from a different angle, showing the scale and beauty of the experience."
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "instructions": "Use lucide-react for all standard icons (MapPin, Clock, Star, Phone, Mail, CheckCircle, etc). If specific WhatsApp icon is missing, you can use an SVG or a suitable message icon."
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette and typography rules.",
+    "Ensure the hero text contrast is maintained using the specified overlay gradient.",
+    "Implement scroll animations using framer-motion.",
+    "The floating WhatsApp button must pulse and be fixed to the bottom right.",
+    "Include 'data-testid' on all interactive elements.",
+    "Override default generic components to feel 'Tropical Premium' with rounded-3xl corners and soft blue-tinted shadows.",
+    "Build the UI in React with Tailwind CSS and Framer Motion."
+  ]
+}
